@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f4f4f9;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background im alt="" />) no-repeat center center/cover;
+      color: white;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+    }
+
+    header a {
+      padding: 12px 25px;
+      background: #4a90e2;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    nav {
+      background: #333;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #4a90e2;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #4a90e2;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    /* ABOUT */
+    .about p {
+      text-align: center;
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    .skills {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .skill {
+      background: white;
+      padding: 20px;
+      margin: 10px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      width: 250px;
+      text-align: center;
+    }
+
+    /* PROJECTS */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .project-card img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    /* SERVICES */
+    .services {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .service {
+      background: #4a90e2;
+      color: white;
+      padding: 25px;
+      margin: 10px;
+      border-radius: 10px;
+      width: 280px;
+      text-align: center;
+    }
+
+    /* TESTIMONIALS */
+    .testimonials {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .testimonial {
+      background: white;
+      padding: 20px;
+      margin: 10px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      width: 280px;
+      text-align: center;
+    }
+
+    /* CONTACT FORM */
+    .contact form {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .contact input, .contact textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .contact button {
+      padding: 12px;
+      background: #4a90e2;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    .contact button:hover {
+      background: #333;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    footer a {
+      color: #4a90e2;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <header>
+    <h1>Welcome to My Portfolio</h1>
+    <p>Web Developer | Designer | Problem Solver</p>
+    <a href="#about">Explore More</a>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I am a creative web developer passionate about building beautiful and functional websites. I focus on clean code, responsive design, and user experience.</p>
+    <div class="skills">
+      <div class="skill"><h3>HTML & CSS</h3><p>Building responsive layouts</p></div>
+      <div class="skill"><h3>JavaScript</h3><p>Interactive web apps</p></div>
+      <div class="skill"><h3>Python</h3><p>Backend development</p></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://picsum.photos/400/200?web" alt="Project 1">
+        <h3>E-commerce Website</h3>
+        <p>Built a responsive shopping website using HTML, CSS, and JS.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/400/200?portfolio" alt="Project 2">
+        <h3>Portfolio Website</h3>
+        <p>A modern personal portfolio to showcase skills and work.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/400/200?blog" alt="Project 3">
+        <h3>Blog Platform</h3>
+        <p>Created a simple blog with categories and user-friendly UI.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services-section">
+    <h2>Services</h2>
+    <div class="services">
+      <div class="service"><h3>Web Design</h3><p>Creative UI/UX designs</p></div>
+      <div class="service"><h3>Development</h3><p>Full-stack web apps</p></div>
+      <div class="service"><h3>SEO</h3><p>Optimized website ranking</p></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="testimonials-section">
+    <h2>Testimonials</h2>
+    <div class="testimonials">
+      <div class="testimonial"><p>"Amazing developer, delivered on time!"</p><strong>- Client A</strong></div>
+      <div class="testimonial"><p>"Great communication and skills."</p><strong>- Client B</strong></div>
+      <div class="testimonial"><p>"Highly recommend for web projects."</p><strong>- Client C</strong></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 My Portfolio | All Rights Reserved</p>
+    <p>
+      <a href="#">LinkedIn</a> |
+      <a href="#">GitHub</a> |
+      <a href="#">Twitter</a>
+    </p>
+  </footer>
+
+</body>
+</html>
